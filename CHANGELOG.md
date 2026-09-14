@@ -3,6 +3,19 @@
 All notable changes to this project are documented in this file.  
 Все важные изменения проекта фиксируются в этом файле.
 
+## [2.0.0] - 2026-03-04
+
+### Added / Добавлено
+- ESP32-C3 firmware now supports BLE telemetry and BLE OTA update flow (`START/CHUNK/FINISH/ABORT` with ACK/NACK statuses).
+- Binary 20-byte telemetry packet for IMU data over BLE notify.
+- iOS SwiftUI/CoreBluetooth source code for device scan/connect, real-time telemetry display, and OTA `.bin` upload.
+- BLE protocol specification in `docs/ble_protocol.md` (RU/EN).
+
+### Changed / Изменено
+- README updated for BLE architecture, OTA flow, and iOS integration.
+- `.gitignore` extended for iOS/Xcode artifacts.
+- Project version bumped to `2.0.0`.
+
 ## [1.0.0] - 2026-03-04
 
 ### Added / Добавлено
